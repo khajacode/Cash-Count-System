@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cash count system</title>
+    <link rel="stylesheet" href="cashcount.css">
+</head>
+<body>
+    <!-- this is for note 2000-->
+    <div class="notes">
+       <div class="imgdiv">
+         <img src="cashimg/2000note.webp"     alt="2000" srcset="" class="img">
+       </div>
+
+       <div class="mul">
+        X
+       </div>
+      
+  <div>
+    <input type="text" onkeyup="inp1()"  class="text"  id="input1">
+  </div>
+   <div class="eqval">
+    =
+  </div>
+  <div class="calculet" id="note2000total">
+    
+  </div>
+    </div>
+<hr>
+<!-- this is for note 500-->
+    <div class="notes">
+       <div class="imgdiv">
+         <img src="cashimg/500note1.jpg" alt="500" srcset="" class="img">
+       </div>
+
+       <div class="mul">
+        X
+       </div>
+      
+  <div>
+    <input type="text" onkeyup="inp2()" class="text" id="input2">
+  </div>
+   <div class="eqval">
+    =
+  </div>
+  <div class="calculet" id="note500total">
+    
+  </div>
+    </div>
+    <hr>
+
+    <!-- this is for note 200-->
+
+
+     <div class="notes">
+       <div class="imgdiv">
+         <img src="cashimg/200note1.jpg" alt="200" srcset="" class="img">
+       </div>
+
+       <div class="mul">
+        X
+       </div>
+      
+  <div>
+    <input type="text" id="input3" onkeyup="inp3()" class="text" >
+  </div>
+   <div class="eqval">
+    =
+  </div>
+  <div class="calculet" id="note200total" >
+    
+  </div>
+    </div>
+    <hr>
+
+    <!-- this is for note 100-->
+
+
+     <div class="notes">
+       <div class="imgdiv">
+         <img src="cashimg/100note.jpg" alt="100" srcset="" class="img">
+       </div>
+
+       <div class="mul">
+        X
+       </div>
+      
+  <div>
+    <input type="text" id="input4" onkeyup="inp4()"class="text">
+  </div>
+   <div class="eqval">
+    =
+  </div>
+  <div class="calculet" id="note100total">
+    
+  </div>
+    </div>
+    <hr>
+
+    <!-- this is for note 50 -->
+
+     <div class="notes">
+       <div class="imgdiv">
+         <img src="cashimg/50note.jpg" alt="50" srcset="" class="img">
+       </div>
+
+       <div class="mul">
+        X
+       </div>
+      
+  <div>
+    <input type="text" id="input5" onkeyup="inp5()" class="text">
+  </div>
+   <div class="eqval">
+    =
+  </div>
+  <div class="calculet" id="note50total">
+    
+  </div>
+    </div>
+    <hr>
+
+    <!-- this is for note 20-->
+
+     <div class="notes">
+       <div class="imgdiv">
+         <img src="cashimg/20note.jpg" alt="20" srcset="" class="img">
+       </div>
+
+       <div class="mul">
+        X
+       </div>
+      
+  <div>
+    <input type="text" id="input6" onkeyup="inp6()" class="text">
+  </div>
+   <div class="eqval">
+    =
+  </div>
+  <div class="calculet" id="note20total">
+    
+  </div>
+    </div>
+    <hr>
+
+    <!-- this is for note 10-->
+ <div class="notes">
+       <div class="imgdiv">
+         <img src="cashimg/10note.jpg" alt="10" srcset="" class="img">
+       </div>
+
+       <div class="mul">
+        X
+       </div>
+      
+  <div>
+    <input type="text" id="input7" onkeyup="inp7()" class="text">
+  </div>
+   <div class="eqval">
+    =
+  </div>
+  <div class="calculet" id="note10total">
+    
+  </div>
+    </div>
+    <hr>
+
+    <div class="total">
+        <div class="total_div" id="total_div">
+<div class="total_cal" id="total">
+    
+</div>
+        </div>
+        <div>
+            <button onclick="clickbtn()" class="btn" id="btn" >Total</button>
+        </div>
+    </div>
+
+<script src="cashcount.js"></script>
+</body>
+</html>
